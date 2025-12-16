@@ -20,3 +20,8 @@ model.fit(X_train_scaled, y_train)
 
 pickle.dump(model, open("mobile_model.pkl", "wb"))
 pickle.dump(scaler, open("scaler.pkl", "wb"))
+#📌 Files Created
+
+#     mobile_model.pkl
+
+#       scaler.pkl
